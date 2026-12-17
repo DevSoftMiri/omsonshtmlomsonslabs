@@ -1,0 +1,2507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Omsons Glassware — Laboratory Glassware Manufacturer &amp; Suppliers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        :root {
+            --blue: #1A56DB;
+            --blue-d: #1043B2;
+            --tint: #EEF4FF;
+            --navy: #0B1B3A;
+            --mid: #374151;
+            --mute: #6B7280;
+            --line: #E3E9F3;
+            --mist: #F6F9FE
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: clip
+        }
+
+        body {
+            font-family: Inter, system-ui, sans-serif;
+            font-size: 15px;
+            line-height: 1.65;
+            color: var(--navy);
+            background: #fff;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: clip
+        }
+
+        img {
+            max-width: 100%;
+            display: block
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 28px
+        }
+
+        section {
+            padding: 88px 0
+        }
+
+        .mist {
+            background: var(--mist)
+        }
+
+        .kick {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            color: var(--blue);
+            margin-bottom: 14px
+        }
+
+        h1,
+        h2 {
+            letter-spacing: -.03em;
+            line-height: 1.08;
+            font-weight: 700
+        }
+
+        h2 {
+            font-size: clamp(1.9rem, 3.6vw, 2.9rem)
+        }
+
+        h2 b {
+            color: var(--blue);
+            font-weight: 800
+        }
+
+        .head {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 52px
+        }
+
+        .head p {
+            color: var(--mute);
+            font-size: 17px;
+            margin-top: 14px
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 13px 26px;
+            border-radius: 999px;
+            background: var(--blue);
+            color: #fff;
+            font-weight: 600;
+            font-size: 14px;
+            border: 0;
+            cursor: pointer
+        }
+
+        .btn:hover {
+            background: var(--blue-d)
+        }
+
+        .btn.ghost {
+            background: #fff;
+            color: var(--navy);
+            border: 1px solid var(--line)
+        }
+
+        :focus-visible {
+            outline: 3px solid rgba(26, 86, 219, .4);
+            outline-offset: 3px
+        }
+
+        /* hero */
+        .hero {
+            background: #fff;
+            padding: 0 0 8px
+        }
+
+        .hs {
+            display: block;
+            position: relative;
+            background: var(--navy);
+            aspect-ratio: 1903/766;
+            min-height: 460px;
+            max-height: 760px;
+            overflow: hidden
+        }
+
+        .hs picture,
+        .hs img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%
+        }
+
+        .hs img {
+            object-fit: cover;
+            object-position: center
+        }
+
+        .hc {
+            position: relative;
+            z-index: 1;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 6% 64px;
+            color: #fff
+        }
+
+        .hb {
+            background: rgba(255, 255, 255, .14);
+            border: 1px solid rgba(255, 255, 255, .3);
+            color: #fff;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 22px
+        }
+
+        .hero h1 {
+            font-size: clamp(2.6rem, 5.2vw, 4.6rem);
+            font-weight: 800;
+            color: #fff;
+            text-shadow: 0 2px 24px rgba(0, 0, 0, .18)
+        }
+
+        .hero h1 span {
+            color: #7DB5FF
+        }
+
+        .hsub {
+            font-size: clamp(1.05rem, 2vw, 1.4rem);
+            font-weight: 300;
+            color: rgba(255, 255, 255, .92);
+            margin: 18px 0 30px
+        }
+
+        .hc .btn {
+            background: #fff;
+            color: var(--navy)
+        }
+
+        .hs:hover .btn {
+            background: var(--tint)
+        }
+
+        .sw {
+            margin-top: -48px;
+            position: relative;
+            z-index: 2
+        }
+
+        .stats {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            box-shadow: 0 24px 60px rgba(11, 27, 58, .12);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr)
+        }
+
+        .stats>div {
+            padding: 28px 12px;
+            text-align: center
+        }
+
+        .stats>div+div {
+            border-left: 1px solid var(--line)
+        }
+
+        .stats b {
+            display: block;
+            font-size: 2.3rem;
+            font-weight: 800;
+            font-style: normal;
+            color: var(--navy);
+            line-height: 1;
+            letter-spacing: -.02em
+        }
+
+        .stats em {
+            color: var(--blue);
+            font-style: normal
+        }
+
+        .stats .lb {
+            display: block;
+            font-size: 13px;
+            color: var(--mute);
+            font-weight: 600;
+            margin-top: 8px
+        }
+
+        @media(max-width:900px) {
+            .hs {
+                aspect-ratio: auto;
+                min-height: 0;
+                max-height: none;
+                display: flex;
+                flex-direction: column
+            }
+
+            .hs picture {
+                position: static;
+                display: block
+            }
+
+            .hs img {
+                position: static;
+                height: auto;
+                max-height: 340px;
+                object-fit: contain;
+                background: #F7FBFF
+            }
+
+            .hc {
+                height: auto;
+                padding: 30px 20px 40px
+            }
+
+            .sw {
+                margin-top: 20px
+            }
+        }
+
+        @media(max-width:820px) {
+            .stats>div:nth-child(n+3) {
+                border-top: 1px solid var(--line)
+            }
+
+            .stats b {
+                font-size: 1.9rem
+            }
+        }
+
+        /* about */
+        .split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 72px;
+            align-items: center
+        }
+
+        .split.rev>:first-child {
+            order: 2
+        }
+
+        .split p {
+            color: var(--mid);
+            margin-top: 16px
+        }
+
+        .split h2 {
+            margin-top: 0
+        }
+
+        .pic {
+            border-radius: 28px;
+            background: var(--mist);
+            padding: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 420px;
+            border: 1px solid var(--line)
+        }
+
+        .pic img {
+            max-height: 440px;
+            width: auto;
+            object-fit: contain
+        }
+
+        .mini {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 26px 0
+        }
+
+        .mini div {
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 16px 8px;
+            text-align: center;
+            background: #fff
+        }
+
+        .mini b {
+            display: block;
+            font-size: 1.6rem;
+            color: var(--blue);
+            line-height: 1
+        }
+
+        .mini span {
+            font-size: 12px;
+            color: var(--mute);
+            font-weight: 600
+        }
+
+        .quote {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 26px 24px;
+            font-size: clamp(1.25rem, 2.4vw, 1.8rem);
+            font-weight: 700;
+            letter-spacing: -.03em;
+            color: #fff;
+            background: linear-gradient(110deg, #1043B2 0%, #1A56DB 48%, #3B82F6 100%)
+        }
+
+        .quote::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(60% 140% at 85% 0%, rgba(255, 255, 255, .22), transparent 60%), radial-gradient(40% 120% at 8% 100%, rgba(10, 31, 94, .35), transparent 60%);
+            pointer-events: none
+        }
+
+        .quote div {
+            position: relative
+        }
+
+        .quote span {
+            color: #CFE0FF
+        }
+
+        /* achievements */
+        .ach {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 16px
+        }
+
+        .ach article {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 32px 20px;
+            text-align: center
+        }
+
+        .ach small {
+            font-weight: 800;
+            letter-spacing: .06em;
+            font-size: 14px
+        }
+
+        .ach .n {
+            font-size: clamp(2.4rem, 4vw, 3.4rem);
+            font-weight: 800;
+            color: #0868B8;
+            line-height: 1;
+            margin: 26px 0
+        }
+
+        .ach h3 {
+            font-size: 13px;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+            margin-bottom: 10px
+        }
+
+        .ach p {
+            font-size: 14px;
+            color: var(--mute)
+        }
+
+        /* product sections */
+        .tag {
+            display: inline-block;
+            background: var(--tint);
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 6px;
+            margin-bottom: 16px
+        }
+
+        .prod h2 {
+            font-size: clamp(1.7rem, 2.8vw, 2.3rem)
+        }
+
+        .prod p a {
+            color: var(--blue);
+            font-weight: 600
+        }
+
+        .icons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 26px 0
+        }
+
+        .ic {
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 14px 8px 12px;
+            text-align: center;
+            background: #fff;
+            transition: border-color .2s, box-shadow .2s
+        }
+
+        .ic:hover {
+            border-color: #BFD2F8;
+            box-shadow: 0 10px 28px rgba(26, 86, 219, .1)
+        }
+
+        .ic img {
+            width: 68px;
+            height: 68px;
+            object-fit: contain;
+            margin: 0 auto 8px
+        }
+
+        .ic span {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--blue);
+            line-height: 1.3
+        }
+
+        .more {
+            color: var(--blue);
+            font-weight: 600;
+            font-size: 14px
+        }
+
+        .more:hover {
+            color: var(--blue-d)
+        }
+
+        /* standards */
+        .std {
+            padding: 44px 0;
+            overflow: hidden;
+            border-block: 1px solid var(--line)
+        }
+
+        .std h3 {
+            text-align: center;
+            font-size: 1.3rem;
+            margin-bottom: 22px
+        }
+
+        .std h3 small {
+            display: block;
+            font-size: 12px;
+            letter-spacing: .14em;
+            color: var(--blue);
+            text-transform: uppercase;
+            margin-bottom: 6px
+        }
+
+        .rail {
+            display: flex;
+            gap: 16px;
+            width: max-content;
+            animation: rail 28s linear infinite
+        }
+
+        .std:hover .rail {
+            animation-play-state: paused
+        }
+
+        .rail div {
+            width: 170px;
+            height: 96px;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px
+        }
+
+        .rail img {
+            max-height: 52px
+        }
+
+        @keyframes rail {
+            to {
+                transform: translateX(calc(-50% - 8px))
+            }
+        }
+
+        /* glassware showcase */
+        .show {
+            display: grid;
+            grid-template-columns: 1fr minmax(260px, 380px) 1fr;
+            gap: 20px;
+            align-items: stretch
+        }
+
+        .col {
+            display: grid;
+            gap: 12px
+        }
+
+        .main {
+            border: 1px solid var(--line);
+            border-radius: 28px;
+            padding: 26px;
+            text-align: center;
+            background: #fff;
+            display: flex;
+            flex-direction: column
+        }
+
+        .main .im {
+            flex: 1;
+            min-height: 200px;
+            position: relative
+        }
+
+        .main .im img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain
+        }
+
+        .main h3 {
+            font-size: 1.4rem;
+            margin: 14px 0 8px
+        }
+
+        .main p {
+            font-size: 13px;
+            color: var(--mute)
+        }
+
+        /* distributors */
+        .dist-top {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center
+        }
+
+        .dist-top p {
+            color: var(--mid);
+            font-size: 17px;
+            margin-top: 18px;
+            max-width: 520px
+        }
+
+        .dist-top img {
+            max-height: 260px;
+            margin-left: auto;
+            object-fit: contain
+        }
+
+        .band {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background: var(--tint);
+            border-radius: 14px;
+            margin: 40px 0 20px
+        }
+
+        .band div {
+            text-align: center;
+            padding: 20px 8px
+        }
+
+        .band div+div {
+            border-left: 1px solid #D6E3FB
+        }
+
+        .band b {
+            display: block;
+            font-size: 1.5rem
+        }
+
+        .band span {
+            font-size: 13px;
+            color: var(--mute)
+        }
+
+        .feats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px
+        }
+
+        .f {
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 22px;
+            background: #fff;
+            display: grid;
+            grid-template-columns: 48px 1fr;
+            gap: 18px;
+            align-items: start;
+            position: relative
+        }
+
+        .f svg {
+            width: 44px;
+            height: 44px;
+            stroke: var(--blue);
+            fill: none;
+            stroke-width: 1.6;
+            stroke-linecap: round;
+            stroke-linejoin: round
+        }
+
+        .f h3 {
+            font-size: 1.05rem;
+            margin-bottom: 6px
+        }
+
+        .f p {
+            font-size: 14px;
+            color: var(--mid);
+            line-height: 1.5
+        }
+
+        .pill {
+            display: inline-block;
+            background: var(--tint);
+            color: #0F3F9E;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 6px;
+            margin: 10px 6px 0 0
+        }
+
+        .f .flag {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            background: var(--blue);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 999px
+        }
+
+        /* testimonials */
+        .tm {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px
+        }
+
+        .tm article {
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            background: #fff
+        }
+
+        .tm .q {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--tint);
+            color: #BFD2F8;
+            font-weight: 800;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        .tm p {
+            font-size: 17px;
+            margin: 20px 0;
+            flex: 1
+        }
+
+        .stars {
+            color: #D9A21B;
+            letter-spacing: 3px;
+            margin-bottom: 18px
+        }
+
+        .who {
+            display: flex;
+            gap: 14px;
+            align-items: center;
+            border-top: 1px solid var(--line);
+            padding-top: 18px
+        }
+
+        .who i {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: var(--tint);
+            color: var(--blue);
+            font-style: normal;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px
+        }
+
+        .who b {
+            display: block;
+            font-size: 15px
+        }
+
+        .who span {
+            font-size: 13px;
+            color: var(--mute)
+        }
+
+        /* why + cta + contact */
+        .why4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-top: 36px
+        }
+
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 22px
+        }
+
+        .badges span {
+            background: var(--tint);
+            color: #1760d2;
+            border: 1px solid #CFE0FF;
+            border-radius: 999px;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .cta {
+            background: var(--blue);
+            color: #fff;
+            border-radius: 32px;
+            padding: 72px 28px;
+            text-align: center
+        }
+
+        .cta h2 {
+            color: #fff
+        }
+
+        .cta h2 span {
+            color: #BBD3FF
+        }
+
+        .cta p {
+            color: #DCE8FF;
+            max-width: 640px;
+            margin: 18px auto 30px;
+            font-size: 17px
+        }
+
+        .cta .row {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap
+        }
+
+        .cta .btn {
+            background: #fff;
+            color: var(--navy)
+        }
+
+        .cta .btn.o {
+            background: transparent;
+            color: #fff;
+            border: 1.5px solid rgba(255, 255, 255, .55)
+        }
+
+        .cta .trust {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 28px;
+            margin-top: 34px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, .2);
+            font-size: 13px;
+            font-weight: 600;
+            color: #DCE8FF
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 64px;
+            align-items: start
+        }
+
+        .contact p {
+            color: var(--mute)
+        }
+
+        .cd {
+            margin-top: 18px;
+            font-size: 14px;
+            color: var(--mid)
+        }
+
+        .cd a {
+            color: var(--blue)
+        }
+
+        .cd strong {
+            color: var(--navy)
+        }
+
+        .form {
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            padding: 28px;
+            background: #fff;
+            box-shadow: 0 20px 50px rgba(11, 27, 58, .06)
+        }
+
+        .form h3 {
+            margin-bottom: 16px
+        }
+
+        .form label {
+            display: block;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--mute);
+            margin: 0 0 4px;
+            text-transform: uppercase;
+            letter-spacing: .04em
+        }
+
+        .form input {
+            width: 100%;
+            padding: 11px 14px;
+            border: 1.5px solid var(--line);
+            border-radius: 10px;
+            margin-bottom: 14px;
+            background: var(--mist);
+            font-size: 14px
+        }
+
+        .form input:focus {
+            outline: 0;
+            border-color: var(--blue);
+            background: #fff
+        }
+
+        .two {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px
+        }
+
+        .form .btn {
+            width: 100%;
+            justify-content: center
+        }
+
+
+        /* distributors: match original layout */
+        #distributors {
+            background: linear-gradient(180deg, #E8F0FC 0, #F6F9FE 150px);
+            border-top: 3px solid var(--blue)
+        }
+
+        #distributors .kick {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: var(--navy);
+            letter-spacing: .2em;
+            font-size: 13px;
+            font-weight: 700
+        }
+
+        #distributors .kick::before {
+            content: "";
+            width: 60px;
+            height: 2px;
+            background: var(--blue)
+        }
+
+        #distributors .dist-top {
+            grid-template-columns: 1.05fr 1fr;
+            align-items: start;
+            gap: 24px
+        }
+
+        #distributors .dist-top h2 {
+            font-size: clamp(2.3rem, 4.6vw, 4rem);
+            line-height: 1.05;
+            letter-spacing: -.035em;
+            font-weight: 600
+        }
+
+        #distributors .dist-top h2 b {
+            font-weight: 700
+        }
+
+        #distributors .dist-top p {
+            font-size: 17px;
+            color: var(--navy);
+            max-width: 560px;
+            line-height: 1.7
+        }
+
+        #distributors .dist-top img {
+            max-height: 340px;
+            width: 100%;
+            object-fit: contain;
+            object-position: right center;
+            margin-left: auto;
+            mix-blend-mode: multiply
+        }
+
+        #distributors .band {
+            background: #EAF1FF;
+            border-radius: 14px;
+            margin: 36px 0 18px
+        }
+
+        #distributors .band div {
+            padding: 22px 8px
+        }
+
+        #distributors .band b {
+            font-size: 1.75rem;
+            font-weight: 600;
+            letter-spacing: -.01em;
+            color: var(--navy)
+        }
+
+        #distributors .band span {
+            font-size: 13px;
+            color: #6B7A90
+        }
+
+        #distributors .feats {
+            gap: 16px
+        }
+
+        #distributors .f {
+            grid-template-columns: 56px 1fr;
+            gap: 20px;
+            padding: 26px 28px;
+            border-radius: 16px;
+            align-items: start
+        }
+
+        #distributors .f svg {
+            width: 50px;
+            height: 50px;
+            stroke-width: 1.5
+        }
+
+        #distributors .f h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            letter-spacing: -.01em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px
+        }
+
+        #distributors .f p {
+            font-size: 14.5px;
+            line-height: 1.55;
+            color: #374151
+        }
+
+        #distributors .f .flag {
+            position: static;
+            flex: 0 0 auto;
+            font-size: 11px;
+            padding: 4px 12px;
+            white-space: nowrap
+        }
+
+        #distributors .pill {
+            margin-top: 14px
+        }
+
+        @media(max-width:820px) {
+            #distributors .dist-top {
+                grid-template-columns: 1fr
+            }
+
+            #distributors .dist-top img {
+                margin: 0;
+                object-position: left center;
+                max-height: 260px
+            }
+        }
+
+        /* distributors: compact, fits one screen */
+        #distributors {
+            padding: clamp(28px, 5vh, 52px) 0
+        }
+
+        #distributors .kick {
+            margin-bottom: 10px;
+            font-size: 12px
+        }
+
+        #distributors .dist-top {
+            gap: 20px;
+            align-items: center
+        }
+
+        #distributors .dist-top h2 {
+            font-size: clamp(1.9rem, min(3.6vw, 6.2vh), 3rem)
+        }
+
+        #distributors .dist-top p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-top: 12px;
+            max-width: 520px
+        }
+
+        #distributors .dist-top img {
+            max-height: min(220px, 28vh)
+        }
+
+        #distributors .band {
+            margin: clamp(16px, 3vh, 28px) 0 12px
+        }
+
+        #distributors .band div {
+            padding: clamp(10px, 2vh, 16px) 8px
+        }
+
+        #distributors .band b {
+            font-size: 1.45rem
+        }
+
+        #distributors .band span {
+            font-size: 12.5px
+        }
+
+        #distributors .feats {
+            gap: 12px
+        }
+
+        #distributors .f {
+            grid-template-columns: 42px 1fr;
+            gap: 14px;
+            padding: clamp(14px, 2.4vh, 20px) 20px
+        }
+
+        #distributors .f svg {
+            width: 38px;
+            height: 38px
+        }
+
+        #distributors .f h3 {
+            font-size: 1.02rem;
+            margin-bottom: 5px
+        }
+
+        #distributors .f p {
+            font-size: 13px;
+            line-height: 1.45
+        }
+
+        #distributors .pill {
+            margin-top: 8px;
+            padding: 2px 9px
+        }
+
+        #distributors .f .flag {
+            font-size: 10.5px;
+            padding: 3px 10px
+        }
+
+        @media(max-width:1000px) {
+            .ach {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .feats,
+            .tm {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .why4 {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .show {
+                grid-template-columns: 1fr
+            }
+
+            .show .main {
+                order: -1
+            }
+
+            .show .col {
+                grid-template-columns: repeat(3, 1fr)
+            }
+        }
+
+        @media(max-width:820px) {
+            section {
+                padding: 60px 0
+            }
+
+            .hero .wrap,
+            .split,
+            .contact,
+            .dist-top {
+                grid-template-columns: 1fr;
+                gap: 32px
+            }
+
+            .split.rev>:first-child {
+                order: 0
+            }
+
+            .pic {
+                order: -1;
+                min-height: 280px
+            }
+
+            .stats,
+            .band {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .stats div:nth-child(3),
+            .band div:nth-child(3) {
+                border-left: 0
+            }
+
+            .dist-top img {
+                margin: 0
+            }
+        }
+
+        @media(max-width:600px) {
+            .wrap {
+                padding: 0 18px
+            }
+
+            .ach,
+            .feats,
+            .tm,
+            .why4 {
+                grid-template-columns: 1fr
+            }
+
+            .icons {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .two {
+                grid-template-columns: 1fr
+            }
+
+            .show .col {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .rail {
+                animation: none
+            }
+        }
+
+        /* why omsons */
+        #why {
+            background: var(--mist);
+            padding: 64px 0
+        }
+
+        #why .wh {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 40px;
+            align-items: center;
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--line)
+        }
+
+        #why .wk {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: var(--tint);
+            border: 1px solid #CFE0FF;
+            border-radius: 999px;
+            padding: 5px 16px;
+            color: var(--blue);
+            font-size: 12.5px;
+            font-weight: 700;
+            letter-spacing: .03em;
+            text-transform: uppercase;
+            margin-bottom: 26px
+        }
+
+        #why .wk::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--blue)
+        }
+
+        #why h2 {
+            font-size: clamp(1.8rem, 3.2vw, 2.7rem);
+            line-height: 1.22
+        }
+
+        #why .wp {
+            color: var(--mid);
+            font-size: 16px;
+            line-height: 1.8;
+            margin-top: 22px;
+            max-width: 600px
+        }
+
+        #why .ws {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px
+        }
+
+        #why .ws div {
+            flex: 1;
+            border-left: 4px solid var(--line);
+            padding: 4px 0 4px 18px
+        }
+
+        #why .ws div:first-child {
+            border-color: var(--blue)
+        }
+
+        #why .ws b {
+            display: block;
+            font-size: clamp(2rem, 3.6vw, 3.1rem);
+            line-height: 1.15;
+            letter-spacing: -.02em
+        }
+
+        #why .ws span {
+            color: var(--mute);
+            font-size: 14px;
+            white-space: nowrap
+        }
+
+        #why .why4 {
+            gap: 24px;
+            margin-top: 40px
+        }
+
+        #why .why4 article {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 10px 24px rgba(11, 27, 58, .08);
+            border-top: 4px solid transparent;
+            transition: border-color .2s
+        }
+
+        #why .why4 article:first-child,
+        #why .why4 article:hover {
+            border-top-color: var(--blue)
+        }
+
+        #why .wt {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 22px
+        }
+
+        #why .wt i {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            background: var(--tint);
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        #why .wt svg {
+            width: 28px;
+            height: 28px;
+            fill: none;
+            stroke: var(--blue);
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round
+        }
+
+        #why .wt span {
+            color: var(--mute);
+            font-size: 17px
+        }
+
+        #why h4 {
+            font-size: 17px;
+            margin-bottom: 8px
+        }
+
+        #why article p {
+            color: var(--mid);
+            font-size: 14px;
+            line-height: 1.55
+        }
+
+        @media(max-width:1000px) {
+            #why .wh {
+                grid-template-columns: 1fr;
+                gap: 32px
+            }
+        }
+
+        @media(max-width:600px) {
+            #why .ws {
+                flex-direction: column
+            }
+
+            #why h2 br {
+                display: none
+            }
+        }
+
+        /* catalog */
+        .cat {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 24px
+        }
+
+        .pc {
+            grid-column: span 2;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 28px;
+            padding: 16px 16px 24px;
+            box-shadow: 0 1px 2px rgba(11, 27, 58, .04), 0 18px 44px rgba(11, 27, 58, .06);
+            transition: transform .35s, box-shadow .35s, border-color .35s
+        }
+
+        .pc:hover {
+            transform: translateY(-6px);
+            border-color: #BFD2F8;
+            box-shadow: 0 28px 60px rgba(26, 86, 219, .15)
+        }
+
+        .pc .pv {
+            background: transparent;
+            border: 0;
+            border-radius: 0;
+            aspect-ratio: 16/10;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        .pc .pv img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            padding: 0;
+            mix-blend-mode: multiply;
+            transition: transform .6s cubic-bezier(.2, .7, .2, 1)
+        }
+
+        .pc:hover .pv img {
+            transform: scale(1.05)
+        }
+
+        .pc .pt {
+            padding: 22px 10px 0
+        }
+
+        .pc h3 {
+            font-size: 1.3rem;
+            letter-spacing: -.02em;
+            line-height: 1.2;
+            margin-bottom: 10px
+        }
+
+        .pc p {
+            font-size: 13.5px;
+            color: var(--mute);
+            line-height: 1.65
+        }
+
+        .pc p a {
+            color: var(--blue);
+            font-weight: 600;
+            position: relative;
+            z-index: 2
+        }
+
+        .ics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            padding: 22px 10px 0;
+            margin-top: auto
+        }
+
+        .ik {
+            background: #F8FAFF;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 12px 6px 10px;
+            text-align: center;
+            transition: background .2s, border-color .2s
+        }
+
+        .ik:hover {
+            background: #fff;
+            border-color: #BFD2F8
+        }
+
+        .ik img {
+            width: 54px;
+            height: 54px;
+            object-fit: contain;
+            margin: 0 auto 6px;
+            filter: drop-shadow(0 6px 12px rgba(37, 99, 235, .12))
+        }
+
+        .ik span {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--blue);
+            line-height: 1.3
+        }
+
+        .lm {
+            align-self: flex-start;
+            margin: 22px 10px 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--tint);
+            color: var(--blue);
+            font-weight: 600;
+            font-size: 13px;
+            padding: 10px 20px;
+            border-radius: 999px;
+            transition: background .2s, color .2s
+        }
+
+        .lm::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 28px
+        }
+
+        .pc:hover .lm {
+            background: var(--blue);
+            color: #fff
+        }
+
+        .pc.wide {
+            grid-column: span 3;
+            display: grid;
+            grid-template-columns: 1fr 46%;
+            grid-template-areas: "t v" "i i" "l l";
+            gap: 0 24px;
+            padding: 28px
+        }
+
+        .pc.wide .pt {
+            grid-area: t;
+            padding: 0;
+            align-self: center
+        }
+
+        .pc.wide .pv {
+            grid-area: v;
+            aspect-ratio: auto;
+            min-height: 320px
+        }
+
+        .pc.wide .ics {
+            grid-area: i;
+            padding: 26px 0 0;
+            grid-template-columns: repeat(3, 1fr)
+        }
+
+        .pc.wide .lm {
+            grid-area: l;
+            margin: 22px 0 0
+        }
+
+        @media(min-width:1200px) {
+            .pc.wide .ics {
+                grid-template-columns: repeat(6, 1fr);
+                gap: 8px
+            }
+
+            .pc.wide .ik img {
+                width: 46px;
+                height: 46px
+            }
+
+            .pc.wide .ik span {
+                font-size: 10.5px
+            }
+        }
+
+        @media(max-width:1000px) {
+
+            .pc,
+            .pc.wide {
+                grid-column: span 6
+            }
+
+            .pc:nth-child(n+3) {
+                grid-column: span 3
+            }
+
+            .pc:nth-child(5) {
+                grid-column: span 6
+            }
+        }
+
+        @media(max-width:700px) {
+            .pc:nth-child(n+3) {
+                grid-column: span 6
+            }
+
+            .pc.wide {
+                display: flex;
+                padding: 16px 16px 24px
+            }
+
+            .pc.wide .pv {
+                order: -1;
+                aspect-ratio: 16/10;
+                min-height: 0
+            }
+
+            .pc.wide .pt {
+                padding: 22px 10px 0
+            }
+
+            .pc.wide .ics {
+                padding: 22px 10px 0
+            }
+
+            .pc.wide .lm {
+                margin: 22px 10px 0
+            }
+        }
+
+        /* sticky catalog heading */
+        .chead {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            isolation: isolate;
+            max-width: 760px;
+            margin: 0 auto 24px;
+            padding: 0 0 28px;
+            transition: padding .3s
+        }
+
+        .chead::before {
+            content: "";
+            position: absolute;
+            inset: 0 -100vmax;
+            background: var(--mist);
+            z-index: -1
+        }
+
+        .chead::after {
+            content: "";
+            position: absolute;
+            left: -100vmax;
+            right: -100vmax;
+            bottom: 0;
+            height: 1px;
+            background: var(--line);
+            opacity: 0;
+            transition: opacity .3s
+        }
+
+        .chead .tag {
+            margin-bottom: 16px;
+            transition: opacity .25s, max-height .3s, margin .3s;
+            max-height: 40px
+        }
+
+        .chead h2 {
+            font-size: clamp(1.7rem, 3vw, 2.5rem);
+            transition: font-size .3s
+        }
+
+        .chead p {
+            max-height: 60px;
+            overflow: hidden;
+            transition: opacity .25s, max-height .3s, margin .3s
+        }
+
+        .chead.stuck {
+            padding: 14px 0 14px
+        }
+
+        .chead.stuck::after {
+            opacity: 1
+        }
+
+        .chead.stuck .tag,
+        .chead.stuck p {
+            opacity: 0;
+            max-height: 0;
+            margin: 0;
+            padding-top: 0;
+            padding-bottom: 0;
+            overflow: hidden
+        }
+
+        .chead.stuck h2 {
+            font-size: clamp(1.15rem, 1.9vw, 1.5rem)
+        }
+
+        #catalog .cat {
+            padding-top: 12px
+        }
+
+        /* three-card row */
+        .pc:not(.wide) {
+            padding: 14px 14px 22px
+        }
+
+        .pc:not(.wide) .pv {
+            background: #F3F7FD;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            aspect-ratio: auto;
+            height: 190px
+        }
+
+        .pc:not(.wide) .pv img {
+            padding: 12px
+        }
+
+        .pc:not(.wide) .pt {
+            padding: 18px 6px 18px
+        }
+
+        .pc:not(.wide) .tag {
+            font-size: 11px;
+            padding: 3px 10px;
+            margin-bottom: 12px
+        }
+
+        .pc:not(.wide) h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px
+        }
+
+        .pc:not(.wide) p {
+            font-size: 12.5px;
+            line-height: 1.6
+        }
+
+        .pc:not(.wide) .ics {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin: auto 6px 0;
+            padding: 16px 0 0;
+            border-top: 1px solid var(--line)
+        }
+
+        .pc:not(.wide) .ik {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-align: left;
+            padding: 8px 9px;
+            border-radius: 10px;
+            min-height: 40px;
+            background: #F8FAFD
+        }
+
+        .pc:not(.wide) .ik img {
+            width: 22px;
+            height: 22px;
+            margin: 0;
+            flex: 0 0 22px;
+            filter: none
+        }
+
+        .pc:not(.wide) .ik span {
+            font-size: 10.5px;
+            font-weight: 600;
+            line-height: 1.25;
+            color: var(--mid)
+        }
+
+        .pc:not(.wide) .lm {
+            margin: 16px 6px 0;
+            font-size: 12.5px;
+            padding: 8px 18px
+        }
+
+        @media(max-width:420px) {
+            .pc:not(.wide) .ics {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        /* distributors: fit one desktop screen */
+        @media (min-width:1001px) {
+            #distributors {
+                --hdr: 0px;
+                /* height of your sticky menu, if you have one */
+                --u: min(0.078125vw, calc((100vh - var(--hdr)) / 660));
+                height: calc(100vh - var(--hdr));
+                padding: 0;
+                display: flex;
+                align-items: center;
+                scroll-margin-top: var(--hdr)
+            }
+
+            #distributors .wrap {
+                width: 100%;
+                max-width: calc(var(--u)*1224);
+                padding: 0 calc(var(--u)*24)
+            }
+
+            #distributors .kick {
+                font-size: calc(var(--u)*12);
+                margin-bottom: calc(var(--u)*10)
+            }
+
+            #distributors .kick::before {
+                width: calc(var(--u)*56)
+            }
+
+            #distributors .dist-top {
+                grid-template-columns: 1.05fr 1fr;
+                gap: calc(var(--u)*24);
+                align-items: center
+            }
+
+            #distributors .dist-top h2 {
+                font-size: calc(var(--u)*44);
+                line-height: 1.08
+            }
+
+            #distributors .dist-top p {
+                font-size: calc(var(--u)*15);
+                line-height: 1.55;
+                margin-top: calc(var(--u)*12);
+                max-width: calc(var(--u)*540)
+            }
+
+            #distributors .dist-top img {
+                height: calc(var(--u)*200);
+                max-height: none;
+                width: 100%;
+                margin: 0
+            }
+
+            #distributors .band {
+                margin: calc(var(--u)*18) 0 calc(var(--u)*12);
+                border-radius: calc(var(--u)*14)
+            }
+
+            #distributors .band div {
+                padding: calc(var(--u)*11) calc(var(--u)*8)
+            }
+
+            #distributors .band b {
+                font-size: calc(var(--u)*25);
+                line-height: 1.3
+            }
+
+            #distributors .band span {
+                font-size: calc(var(--u)*12.5)
+            }
+
+            #distributors .feats {
+                grid-template-columns: repeat(3, 1fr);
+                gap: calc(var(--u)*12)
+            }
+
+            #distributors .f {
+                grid-template-columns: calc(var(--u)*40) 1fr;
+                gap: calc(var(--u)*14);
+                padding: calc(var(--u)*16) calc(var(--u)*18);
+                border-radius: calc(var(--u)*16)
+            }
+
+            #distributors .f svg {
+                width: calc(var(--u)*38);
+                height: calc(var(--u)*38)
+            }
+
+            #distributors .f h3 {
+                font-size: calc(var(--u)*16);
+                line-height: 1.3;
+                margin-bottom: calc(var(--u)*5);
+                gap: calc(var(--u)*8)
+            }
+
+            #distributors .f p {
+                font-size: calc(var(--u)*13);
+                line-height: 1.45
+            }
+
+            #distributors .f .flag {
+                font-size: calc(var(--u)*10);
+                padding: calc(var(--u)*3) calc(var(--u)*9)
+            }
+
+            #distributors .pill {
+                font-size: calc(var(--u)*11);
+                margin: calc(var(--u)*8) calc(var(--u)*5) 0 0;
+                padding: calc(var(--u)*2) calc(var(--u)*9);
+                border-radius: calc(var(--u)*6)
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="hero" id="home">
+        <a class="hs" href="https://omsonslabs.com/laboratory-syringe-filters/"
+            aria-label="Open laboratory syringe filters page">
+            <picture>
+                <source media="(max-width:900px)"
+                    srcset="https://omsonslabs.com/wp-content/uploads/Laboratory-filters.png">
+                <img src="https://omsonslabs.com/wp-content/uploads/filter-home-page-new--e1794997563922.png"
+                    width="1903" height="766" alt="Omsons laboratory filters">
+            </picture>
+            <div class="hc">
+                <span class="hb">Precision Filtration</span>
+                <h1>Laboratory<br><span>Filters</span></h1>
+                <p class="hsub">Clog-free flow...<br>Consistent results.</p>
+                <span class="btn">Explore Filters</span>
+            </div>
+        </a>
+        <div class="wrap sw">
+            <div class="stats">
+                <div><b><span class="cu" data-t="700">700</span><em>+</em></b><span class="lb">Distribution
+                        Channels</span></div>
+                <div><b><span class="cu" data-t="40">40</span><em>+</em></b><span class="lb">Years of Experience</span>
+                </div>
+                <div><b><span class="cu" data-t="400" data-s="K">400K</span><em>+</em></b><span class="lb">Sq. Ft.
+                        Facility</span></div>
+                <div><b><span class="cu" data-t="60">60</span><em>+</em></b><span class="lb">Countries Served</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="wrap split">
+            <div>
+                <p class="kick">Who We Are</p>
+                <h2>Laboratory Glassware<br><b>Manufacturer &amp; Suppliers</b></h2>
+                <p>Omsons Glassware Pvt Ltd is a trusted name in laboratory equipment, specialising in high-quality
+                    hydrometers, thermometers, and laboratory glassware. With decades of expertise, we bring
+                    precision-engineered products to research labs, industries, and scientific institutions worldwide.
+                </p>
+                <p>All products are made from premium borosilicate 3.3 glass, following international standards for
+                    accuracy, safety, and durability. We offer product customisation to meet specific client needs at
+                    special sizes, markings, and branding.</p>
+                <div class="mini">
+                    <div><b>700+</b><span>Products</span></div>
+                    <div><b>40+</b><span>Years</span></div>
+                    <div><b>60+</b><span>Countries</span></div>
+                </div>
+                <a href="#products" class="btn">Explore Products</a>
+            </div>
+            <a class="pic" href="https://omsonslabs.com/laboratory-glassware/"><img
+                    src="https://omsonslabs.com/wp-content/uploads/Laboratory-Glassware-Manufacturer-Suppliers.png"
+                    alt="Laboratory glassware manufacturer"></a>
+        </div>
+    </section>
+
+    <div class="quote">
+        <div>Quality Lab Solutions, <span>You Can Trust...</span></div>
+    </div>
+
+    <section class="mist" id="catalog">
+        <div class="wrap">
+            <div class="head chead"><span class="tag">Omsons Product Catalog</span>
+                <h2>Precision Laboratory Solutions &amp; Instrumentation</h2>
+                <p>Engineered for compliance, reliability, and accuracy across scientific workflows.</p>
+            </div>
+            <div class="cat">
+                <article class="pc wide" id="filters">
+                    <div class="pv"><img loading="lazy"
+                            src="https://omsonslabs.com/wp-content/uploads/Syringe-Filters-Filter-Funnels.jpg"
+                            alt="Syringe Filters & Filter Funnels"></div>
+                    <div class="pt"><span class="tag">Filtration Solutions</span>
+                        <h3>Syringe Filters &amp; Filter Funnels</h3>
+                        <p>High-quality Syringe Filters and Filter Funnels designed for reliable and efficient
+                            laboratory use. Known for precision engineering and strict quality control, each product
+                            offers excellent chemical resistance, strong membrane integrity, and consistent filtration
+                            performance. Our syringe filters provide clog-free flow, while the filter funnels are
+                            durable, easy to handle, and compatible with various filter papers.</p>
+                    </div>
+                    <div class="ics">
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947135/1_Broad_Compatibilty_001_cg8twg.png"
+                                alt="Broad Compatibility"><span>Broad Compatibility</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947135/2_Reliable_Sterilization_001_o8kybd.png"
+                                alt="Reliable Sterilization"><span>Reliable Sterilization</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947135/3_High_Throughput_001_m0jjni.png"
+                                alt="High Throughput"><span>High Throughput</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947135/5_Wide_Applications_001_p5c8wi.png"
+                                alt="Wide Application"><span>Wide Application</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947136/6_Trusted_Quality_001_wvszfe.png"
+                                alt="Trusted Quality"><span>Trusted Quality</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947135/4_Multi-Layered_001_r6vylv.png"
+                                alt="Multi Layered"><span>Multi Layered</span></div>
+                    </div><a class="lm" href="https://omsonslabs.com/laboratory-syringe-filters/" target="_blank"
+                        rel="noopener">Learn More <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></a>
+                </article>
+                <article class="pc wide" id="hydrometers">
+                    <div class="pv"><img loading="lazy"
+                            src="https://omsonslabs.com/wp-content/uploads/Glass-Hydrometer-Manufacturer.png"
+                            alt="Glass Hydrometer Manufacturer"></div>
+                    <div class="pt"><span class="tag">Density Measurement</span>
+                        <h3>Glass Hydrometer Manufacturer</h3>
+                        <p>At Omsons Lab, precision is the key to laboratory experiments. Our glass hydrometers are
+                            precision instruments designed to measure liquid density with far-reaching applications
+                            across pharmaceuticals, food processing, petroleum, and quality control.</p>
+                    </div>
+                    <div class="ics">
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948525/1_Easy_to_Read_Scale_001_ozxnrx.png"
+                                alt="Easy To Read Scale"><span>Easy To Read Scale</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948526/2_Chemical_Resistant_001_i6ct6g.png"
+                                alt="Chemical Resistant"><span>Chemical Resistant</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948526/3_High_Acccuracy_001_cbriev.png"
+                                alt="High Accuracy"><span>High Accuracy</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948527/4_Individually_Calibrated_001_pkgjst.png"
+                                alt="Individually Calibrated"><span>Individually Calibrated</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948527/5_Multiple_Range_001_kaaqgn.png"
+                                alt="Multiple Range"><span>Multiple Range</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948527/6_Dimansional_Stability_001_vvykms.png"
+                                alt="Dimensional Stability"><span>Dimensional Stability</span></div>
+                    </div><a class="lm" href="https://omsonslabs.com/glass-hydrometer/" target="_blank"
+                        rel="noopener">Learn More <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></a>
+                </article>
+                <article class="pc" id="thermometers">
+                    <div class="pv"><img loading="lazy"
+                            src="https://omsonslabs.com/wp-content/uploads/Laboratory-Thermometer-Manufacturer.png"
+                            alt="Laboratory Thermometer Manufacturer"></div>
+                    <div class="pt"><span class="tag">Temperature Measurement</span>
+                        <h3>Laboratory Thermometer Manufacturer</h3>
+                        <p>Omsons Labs is leading the way in reliable temperature measurement. With our laboratory glass
+                            thermometers, we offer precision monitoring across various fields — from pharmaceuticals to
+                            food processing.</p>
+                    </div>
+                    <div class="ics">
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948192/1_Easy_to_Read_Scale_001_t5hkar.png"
+                                alt="Easy To Read Scale"><span>Easy To Read Scale</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948192/2_Chemical_Resistant_001_zhjhbp.png"
+                                alt="Chemical Resistant"><span>Chemical Resistant</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948192/3_High_Acccuracy_001_pyn0wr.png"
+                                alt="High Accuracy"><span>High Accuracy</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948193/4_Individually_Calibrated_001_vyirsr.png"
+                                alt="Individually Calibrated"><span>Individually Calibrated</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948193/5_Excellent_Clarity_001_o8oaeo.png"
+                                alt="Excellent Quality"><span>Excellent Quality</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781948193/6_Wide_Temperature_Range_001_olpavb.png"
+                                alt="Wide Temperature"><span>Wide Temperature</span></div>
+                    </div><a class="lm" href="https://omsonslabs.com/laboratory-thermometer/" target="_blank"
+                        rel="noopener">Learn More <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></a>
+                </article>
+                <article class="pc" id="plasticware">
+                    <div class="pv"><img loading="lazy"
+                            src="https://omsonslabs.com/wp-content/uploads/Laboratory-Plasticware-Manufacturer.png"
+                            alt="Laboratory Plasticware Manufacturer"></div>
+                    <div class="pt"><span class="tag">QR-Coded Plasticware</span>
+                        <h3>Laboratory Plasticware Manufacturer</h3>
+                        <p>Omsons Glassware Pvt Ltd offers an extensive range of durable and high-quality <a
+                                href="https://omsonslabs.com/product-category/plasticware/" target="_blank"
+                                rel="noopener">laboratory plasticware</a>, now enhanced with QR codes for smarter and
+                            more efficient lab operations. Every equipment comes with a unique QR code that provides
+                            instant access to specifications, usage guidelines, batch numbers, safety data sheets, and
+                            digital certificates.</p>
+                    </div>
+                    <div class="ics">
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781949202/1_PP-PMP-LDPE-HDPE_001_iuwg0a.png"
+                                alt="PP/PMP/LDPE/HDPE"><span>PP/PMP/LDPE/HDPE</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781949203/3_Leak_Proof_003_nfr7kc.png"
+                                alt="Leak Proof"><span>Leak Proof</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781949202/2_Highly_Durable_001_wql4jb.png"
+                                alt="Highly Durable"><span>Highly Durable</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781949203/4_QR_Coded_001_x8zq9k.png"
+                                alt="QR Coded"><span>QR Coded</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781949203/5_Light_Weight_001_isxize.png"
+                                alt="Light Weight"><span>Light Weight</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781949204/6_Shatter_Proof_001_r85hum.png"
+                                alt="Shatter Proof"><span>Shatter Proof</span></div>
+                    </div><a class="lm" href="https://omsonslabs.com/laboratory-plasticware/" target="_blank"
+                        rel="noopener">Learn More <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></a>
+                </article>
+                <article class="pc" id="instruments">
+                    <div class="pv"><img loading="lazy"
+                            src="https://omsonslabs.com/wp-content/uploads/Laboratory-Instruments-Manufacturer.png"
+                            alt="Laboratory Instruments Manufacturer"></div>
+                    <div class="pt"><span class="tag">Microprocessor Based</span>
+                        <h3>Laboratory Instruments Manufacturer</h3>
+                        <p>Omsons Glassware Pvt Ltd offers a comprehensive range of microprocessor-based lab top
+                            instruments designed to be smart, reliable, and user-friendly. These apparatus help
+                            laboratories perform tasks more accurately and efficiently with minimal effort.</p>
+                    </div>
+                    <div class="ics">
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947753/1_Microproessor_Based_001_wkkix4.png"
+                                alt="Microprocessor"><span>Microprocessor</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947754/2_Integrated_Thermal_Safety_001_o1vht1.png"
+                                alt="Integrated Thermal Safety"><span>Integrated Thermal Safety</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947754/3_LED_Indicators_001_yppnqk.png"
+                                alt="LED Indicator"><span>LED Indicator</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947754/6_Compact_Design_001_typrab.png"
+                                alt="Compact Design"><span>Compact Design</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947754/4_User_Firiendly_001_d5iugc.png"
+                                alt="User Friendly"><span>User Friendly</span></div>
+                        <div class="ik"><img loading="lazy"
+                                src="https://res.cloudinary.com/dzrg0utcm/image/upload/v1781947755/5_100_PAT_Tested_001_rhudpw.png"
+                                alt="100% PAT Tested"><span>100% PAT Tested</span></div>
+                    </div><a class="lm" href="https://omsonslabs.com/laboratory-equipment/" target="_blank"
+                        rel="noopener">Learn More <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <div class="wrap">
+            <div class="head">
+                <p class="kick">By the numbers</p>
+                <h2>Statistics &amp; <b>Achievements</b></h2>
+                <p>Four decades of precision, quality, and global impact</p>
+            </div>
+            <div class="ach">
+                <article><small>EST</small>
+                    <div class="n">40+</div>
+                    <h3>Years of experience</h3>
+                    <p>Delivering trusted laboratory products and solutions since 1983.</p>
+                </article>
+                <article><small>GLB</small>
+                    <div class="n">80+</div>
+                    <h3>Countries served</h3>
+                    <p>Connecting laboratories worldwide through an extensive international distribution network.</p>
+                </article>
+                <article><small>SKU</small>
+                    <div class="n">9,000+</div>
+                    <h3>Product SKUs</h3>
+                    <p>A comprehensive portfolio of laboratory glassware, instruments, consumables, and scientific
+                        solutions.</p>
+                </article>
+                <article><small>CP</small>
+                    <div class="n">300+</div>
+                    <h3>Channel partners</h3>
+                    <p>A strong network of distribution partners supporting customers across international markets.</p>
+                </article>
+                <article><small>CERT</small>
+                    <div class="n">25</div>
+                    <h3>Certifications</h3>
+                    <p>Demonstrating our commitment to product quality, compliance, and recognized industry standards.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div class="std">
+        <h3><small>Global Benchmarks</small>Built Around International Testing Standards</h3>
+        <div class="rail" id="rail"></div>
+    </div>
+
+    <section id="products">
+        <div class="wrap">
+            <div class="head">
+                <p class="kick">Our Product Range</p>
+                <h2>Everything Your Lab <b>Needs</b></h2>
+                <p>From precision glassware to advanced instruments — a complete ecosystem for laboratory excellence.
+                </p>
+            </div>
+            <div class="show">
+                <div class="col" id="gl"></div>
+                <a class="main" href="https://omsonslabs.com/laboratory-glassware/">
+                    <div class="im"><img src="https://omsonslabs.com/wp-content/uploads/laboratory-glasswares.png"
+                            alt="Laboratory Glassware"></div>
+                    <h3>Laboratory Glassware</h3>
+                    <p>Precision-crafted borosilicate 3.3 glassware for every lab application — beakers, flasks,
+                        cylinders, burettes, and more. Each item is manufactured to DIN, EN, ISO, and USP standards
+                        ensuring accuracy and safety.</p>
+                </a>
+                <div class="col" id="gr"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mist" id="distributors">
+        <div class="wrap">
+            <div class="dist-top">
+                <div>
+                    <p class="kick">Partner with OMSONS</p>
+                    <h2>Why <b>distributors</b> grow with <b>OMSONS</b></h2>
+                    <p>One manufacturer for glassware, filtration, measurement and instruments: built to ISO, ASTM and
+                        USP standards, export-ready and backed by dedicated partner support.</p>
+                </div>
+                <img src="https://omsonslabs.com/wp-content/uploads/laboratory-glasswares.png"
+                    alt="Omsons glassware range">
+            </div>
+            <div class="band">
+                <div><b>40+</b><span>Years of manufacturing</span></div>
+                <div><b>80+</b><span>Countries with partners</span></div>
+                <div><b>9,000+</b><span>Products to sell</span></div>
+                <div><b>300+</b><span>Channel partners</span></div>
+            </div>
+            <div class="feats">
+                <div class="f"><svg viewBox="0 0 48 48">
+                        <path d="M24 4l9 5v10l-9 5-9-5V9zM24 24l9 5v10l-9 5-9-5V29z" />
+                        <path d="M24 14v10M15 9l9 5 9-5" />
+                    </svg>
+                    <div>
+                        <h3>One source, one shipment</h3>
+                        <p>Glassware, filtration, hydrometers, thermometers and instruments from a single manufacturer,
+                            consolidated into one container.</p>
+                    </div>
+                </div>
+                <div class="f"><svg viewBox="0 0 48 48">
+                        <path d="M24 5l6 3 7-1 3 6 5 4-2 7 2 7-5 4-3 6-7-1-6 3-6-3-7 1-3-6-5-4 2-7-2-7 5-4 3-6 7 1z"
+                            transform="scale(.9) translate(3 3)" />
+                    </svg>
+                    <div>
+                        <h3>Tender-ready quality</h3>
+                        <p>Built to ISO, ASTM and USP standards under a certified ISO 9001 system, so your quotes
+                            qualify.</p><span class="pill">ISO</span><span class="pill">ASTM</span><span
+                            class="pill">USP</span>
+                    </div>
+                </div>
+                <div class="f"><svg viewBox="0 0 48 48">
+                        <rect x="6" y="6" width="14" height="14" rx="3" />
+                        <rect x="28" y="6" width="14" height="14" rx="3" />
+                        <rect x="6" y="28" width="14" height="14" rx="3" />
+                        <path d="M28 28h6v6h-6zM38 38h4M28 42h4" />
+                    </svg>
+                    <div>
+                        <h3>QR-coded glassware <span class="flag">Scan and verify</span></h3>
+                        <p>Every piece carries a printed QR code. Your customers scan it and get the certificate
+                            instantly, with no paperwork requests to you.</p>
+                    </div>
+                </div>
+                <div class="f"><svg viewBox="0 0 48 48">
+                        <path d="M12 6h18l8 8v28H12z" />
+                        <path d="M30 6v8h8" />
+                        <circle cx="20" cy="26" r="4" />
+                        <path d="M14 40c0-4 3-6 6-6s6 2 6 6" />
+                    </svg>
+                    <div>
+                        <h3>Export-ready documentation</h3>
+                        <p>Certificates of origin, COAs, technical data sheets and accurate packing lists with every
+                            shipment for smooth customs clearance.</p>
+                    </div>
+                </div>
+                <div class="f"><svg viewBox="0 0 48 48">
+                        <path d="M6 24L24 6h16v16L22 40z" />
+                        <circle cx="32" cy="14" r="2.5" />
+                    </svg>
+                    <div>
+                        <h3>OEM and private label</h3>
+                        <p>Build your own brand with our manufacturing: custom specifications, printing and packaging.
+                        </p>
+                    </div>
+                </div>
+                <div class="f"><svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="12" r="5" />
+                        <circle cx="10" cy="16" r="4" />
+                        <circle cx="38" cy="16" r="4" />
+                        <path d="M14 40c0-7 4-11 10-11s10 4 10 11M3 32c0-5 3-8 7-8M45 32c0-5-3-8-7-8" />
+                    </svg>
+                    <div>
+                        <h3>Partner support</h3>
+                        <p>Catalogues, product images, technical training and a dedicated export account manager for
+                            your team.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why">
+        <div class="wrap">
+            <div class="wh">
+                <div>
+                    <p class="wk">Why leading laboratories choose Omsons</p>
+                    <h2>Trusted Laboratory Solutions<br>for a <b>Global Market</b></h2>
+                    <p class="wp">For over four decades, Omsons delivers high-quality laboratory glassware trusted by
+                        research institutes, universities, healthcare facilities, and industries worldwide.</p>
+                </div>
+                <div class="ws">
+                    <div><b>40+</b><span>Years of Legacy</span></div>
+                    <div><b>60+</b><span>Countries Reached</span></div>
+                    <div><b>700+</b><span>Global Partners</span></div>
+                </div>
+            </div>
+            <div class="why4">
+                <article>
+                    <div class="wt"><i><svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="8" />
+                                <path d="M12 2v6M12 16v6M2 12h6M16 12h6" />
+                            </svg></i><span>01</span></div>
+                    <h4>Precision Manufacturing</h4>
+                    <p>Built to international tolerance standards for consistent and repeatable results in every lab
+                        application.</p>
+                </article>
+                <article>
+                    <div class="wt"><i><svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M2 12h20M12 2c3 3 4 6 4 10s-1 7-4 10c-3-3-4-6-4-10s1-7 4-10z" />
+                            </svg></i><span>02</span></div>
+                    <h4>Trusted Worldwide</h4>
+                    <p>Supplying laboratories, universities, and industries in 60+ countries across every continent.</p>
+                </article>
+                <article>
+                    <div class="wt"><i><svg viewBox="0 0 24 24">
+                                <path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.500-2-8-6-8-11V5z" />
+                                <path d="M8.500 12l2.500 2.500 4.500-5" />
+                            </svg></i><span>03</span></div>
+                    <h4>ISO &amp; CE Certified</h4>
+                    <p>Every product undergoes rigorous quality testing before shipment — no exceptions, no compromises.
+                    </p>
+                </article>
+                <article>
+                    <div class="wt"><i><svg viewBox="0 0 24 24">
+                                <path d="M2 5h12v12H2zM14 9h4l4 4v4h-8" />
+                                <circle cx="6" cy="18" r="2" />
+                                <circle cx="17" cy="18" r="2" />
+                            </svg></i><span>04</span></div>
+                    <h4>Reliable Delivery</h4>
+                    <p>A strong global distribution network of 700+ partners ensuring timely and secure supply.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="mist" id="testimonials">
+        <div class="wrap">
+            <div class="head">
+                <p class="kick">What our customers say</p>
+                <h2>Customer <b>Testimonials</b></h2>
+                <p>Real stories from laboratories and professionals who trust OMSONS every day</p>
+            </div>
+            <div class="tm">
+                <article>
+                    <div class="q">“</div>
+                    <p>The pipettes improved our high-throughput workflow and the after-sales support has been genuinely
+                        dependable.</p>
+                    <div class="stars">★★★★★</div>
+                    <div class="who"><i>AP</i>
+                        <div><b>Dr. Ananya Patel</b><span>Research Scientist · CSIR-CDRI</span></div>
+                    </div>
+                </article>
+                <article>
+                    <div class="q">“</div>
+                    <p>OMSONS delivers consistent quality and dependable timelines, which matters enormously for
+                        procurement and distribution.</p>
+                    <div class="stars">★★★★★</div>
+                    <div class="who"><i>MJ</i>
+                        <div><b>Marcus Jensen</b><span>Procurement Director · LabSupply Europe</span></div>
+                    </div>
+                </article>
+                <article>
+                    <div class="q">“</div>
+                    <p>The teaching lab uses OMSONS burettes heavily and they have remained smooth and reliable across
+                        years of use.</p>
+                    <div class="stars">★★★★★</div>
+                    <div class="who"><i>PV</i>
+                        <div><b>Prof. Priya Verma</b><span>Head of Chemistry · IIT Roorkee</span></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="wrap">
+            <div class="cta">
+                <p class="kick" style="color:#BBD3FF">Global Leader in Laboratory Solutions</p>
+                <h2>Equip Your Laboratory<br><span>with Confidence</span></h2>
+                <p>Explore our complete range of laboratory glassware, plasticware, filtration products, and scientific
+                    consumables trusted by researchers worldwide.</p>
+                <div class="row"><a class="btn" href="https://omsonslabs.com/about-us/">Request Quote</a><a
+                        class="btn o" href="https://omsonslabs.com/contact-us/">Become a Distributor</a></div>
+                <div class="trust"><span>ISO Certified</span><span>40+ Years Experience</span><span>60+
+                        Countries</span><span>Global Distribution Network</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="padding-top:20px">
+        <div class="wrap contact">
+            <div>
+                <p class="kick">Get In Touch</p>
+                <h2>Let's Work Together</h2>
+                <p style="margin-top:16px">Whether you're looking to place an order, request a custom product, or become
+                    a dealer — our team is ready to assist you.</p>
+                <p class="cd"><a href="mailto:info@omsonslabs.com">info@omsonslabs.com</a></p>
+                <p class="cd"><strong>Domestic (India)</strong><br><a href="tel:+919034252518">+91 9034 252518</a><br><a
+                        href="tel:+919813163495">+91 9813 163495</a><br><strong>Exports (Other)</strong><br><a
+                        href="tel:+919992525018">+91 999 2525 018</a></p>
+                <p class="cd">Khuda Kalan to Sapehra Road,<br>Village: Sapehra P.O. - Pilkhani<br>Ambala Cantt, Haryana
+                    133104</p>
+                <p class="cd"><strong>About Us</strong><br>OMSONS — State-of-the-line Microprocessor lab facility is
+                    spread across 400,000+ square meters, making it one of the largest pioneering companies producing
+                    Laboratory Glassware, Hydrometers, and Thermometers for 40+ years at our manufacturing plant in
+                    India.</p>
+            </div>
+            <form class="form" id="enq">
+                <h3>Quick Enquiry</h3>
+                <div class="two">
+                    <div><label for="n">Name</label><input id="n" name="name" placeholder="Your name" required></div>
+                    <div><label for="p">Phone Number</label><input id="p" name="phone" type="tel"
+                            placeholder="+91 00000 00000" required></div>
+                </div>
+                <label for="e">Email Address</label><input id="e" name="email" type="email"
+                    placeholder="you@example.com" required>
+                <label for="c">Country</label><input id="c" name="country" placeholder="Your country">
+                <button class="btn" type="submit">Submit Enquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        var C = 'https://res.cloudinary.com/dzrg0utcm/image/upload/', U = 'https://omsonslabs.com/wp-content/uploads/';
+        var card = function (x) { return '<div class="ic"><img loading="lazy" src="' + C + x[0] + '.png" alt="' + x[1] + '"><span>' + x[1] + '</span></div>' };
+        var G = [['v1781951005/1_Boro_3.3_Glass_001_dxhpte', 'Boro 3.3 Glass'], ['v1781951003/2_Chemical_Resistant_001_ijgq8r', 'Chemical Resistant'], ['v1781951003/3_Thermal_Shock_Resistant_001_kpu4ov', 'Thermal Shock'], ['v1781951004/4_Acid_Proof_Print_001_th65aq', 'Acid Proof'], ['v1781951005/5_Excellent_Clarity_001_hqz0vp', 'Excellent Clarity'], ['v1781951004/6_QR_Coded_001_vjchxm', 'QR Coded']];
+        document.getElementById('gl').innerHTML = G.slice(0, 3).map(card).join('');
+        document.getElementById('gr').innerHTML = G.slice(3).map(card).join('');
+        var S = ['astm-rjr8rhogh339vnjtf93000z4qrlmx0kow93mla1la8', 'din-rjr8rhogh339vnjtf93000z4qrlmx0kow93mla1la8', 'en-rjr8rimanx4k79ig9rhmkiqlc5h04pof8dr42k0740', 'ISI-1-rjr8rp75zrdkgj8w7cc0jz2thukkmlejlabifhqfwg', 'iso-rjr8rq506leus57j1uqn4gua38fxuai9xeyzwrp1q8', 'usp-rjr8rs0ok9hffd4sqvjw9gd7a06o9opqlo9yvbm9ds'], A = ['ASTM', 'DIN', 'EN', 'ISI', 'ISO', 'USP'];
+        document.getElementById('rail').innerHTML = S.concat(S).map(function (s, i) { return '<div><img src="' + U + 'elementor/thumbs/' + s + '.png" alt="' + (i < 6 ? A[i] : '') + '"></div>' }).join('');
+        /* count-up on hero stats */
+        var io = new IntersectionObserver(function (en) {
+            en.forEach(function (e) {
+                if (!e.isIntersecting) return; io.unobserve(e.target);
+                e.target.querySelectorAll('.cu').forEach(function (el) { var t = +el.dataset.t, s = el.dataset.s || '', t0 = performance.now(); (function f(n) { var p = Math.min((n - t0) / 1500, 1); el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * t) + s; if (p < 1) requestAnimationFrame(f) })(t0) })
+            })
+        });
+        io.observe(document.querySelector('.stats'));
+        /* pin state for catalog heading */
+        (function () {
+            var s = document.getElementById('catalog'), c = s.querySelector('.chead');
+            function t() { var r = s.getBoundingClientRect(); c.classList.toggle('stuck', r.top <= -90 && r.bottom > c.offsetHeight + 120) }
+            addEventListener('scroll', t, { passive: true }); addEventListener('resize', t); t()
+        })();
+        /* enquiry → mailto */
+        document.getElementById('enq').addEventListener('submit', function (e) {
+            e.preventDefault(); var f = e.target, v = function (n) { return f.elements[n].value.trim() };
+            location.href = 'mailto:exportsomsons@gmail.com?subject=' + encodeURIComponent('New Export Enquiry from ' + v('name')) + '&body=' + encodeURIComponent(['Dear Omsons Exports Team,', '', 'Please find the enquiry details below:', '', 'Name: ' + v('name'), 'Phone Number: ' + v('phone'), 'Email Address: ' + v('email'), 'Country: ' + (v('country') || 'Not provided'), '', 'Kind regards,', v('name')].join('\n'))
+        });
+    </script>
+</body>
+
+</html>
