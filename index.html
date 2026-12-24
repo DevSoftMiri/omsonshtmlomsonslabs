@@ -507,15 +507,19 @@
 
         /* standards */
         .std {
-            padding: 44px 0;
+            padding: 30px 0;
             overflow: hidden;
             border-block: 1px solid var(--line)
+        }
+
+        #achievements {
+            padding-bottom: 36px
         }
 
         .std h3 {
             text-align: center;
             font-size: 1.3rem;
-            margin-bottom: 22px
+            margin-bottom: 16px
         }
 
         .std h3 small {
@@ -2972,7 +2976,23 @@
         document.getElementById('gl').innerHTML = G.slice(0, 3).map(card).join('');
         document.getElementById('gr').innerHTML = G.slice(3).map(card).join('');
         var S = ['astm-rjr8rhogh339vnjtf93000z4qrlmx0kow93mla1la8', 'din-rjr8rhogh339vnjtf93000z4qrlmx0kow93mla1la8', 'en-rjr8rimanx4k79ig9rhmkiqlc5h04pof8dr42k0740', 'ISI-1-rjr8rp75zrdkgj8w7cc0jz2thukkmlejlabifhqfwg', 'iso-rjr8rq506leus57j1uqn4gua38fxuai9xeyzwrp1q8', 'usp-rjr8rs0ok9hffd4sqvjw9gd7a06o9opqlo9yvbm9ds'], A = ['ASTM', 'DIN', 'EN', 'ISI', 'ISO', 'USP'];
-        document.getElementById('rail').innerHTML = S.concat(S).map(function (s, i) { return '<div><img src="' + U + 'elementor/thumbs/' + s + '.png" alt="' + (i < 6 ? A[i] : '') + '"></div>' }).join('');
+        var rail = document.getElementById('rail');
+        var labeledLogos = S.map(function (s, i) { return '<div><img src="' + U + 'elementor/thumbs/' + s + '.png" alt="' + A[i] + '"></div>' }).join('');
+        var decorativeLogos = S.map(function (s) { return '<div><img src="' + U + 'elementor/thumbs/' + s + '.png" alt=""></div>' }).join('');
+        var logoSetWidth, renderedLogoSets = 0;
+        function renderLogoRail() {
+            if (!logoSetWidth) {
+                rail.innerHTML = labeledLogos;
+                logoSetWidth = rail.scrollWidth;
+            }
+            var logoSets = Math.max(1, Math.ceil((rail.parentElement.clientWidth + 16) / logoSetWidth));
+            if (logoSets === renderedLogoSets) return;
+            var group = labeledLogos + new Array(logoSets).join(decorativeLogos);
+            rail.innerHTML = group + new Array(logoSets + 1).join(decorativeLogos);
+            renderedLogoSets = logoSets;
+        }
+        renderLogoRail();
+        addEventListener('resize', renderLogoRail);
         /* count-up on hero stats */
         var io = new IntersectionObserver(function (en) {
             en.forEach(function (e) {
